@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://www.flightsimulator.com</id>
   <title>MSFS Blog</title>
-  <updated>2026-12-09T03:31:55.916822+00:00</updated>
+  <updated>2026-12-10T07:29:19.684574+00:00</updated>
   <link href="https://www.flightsimulator.com" rel="alternate"/>
   <link href="https://raw.githubusercontent.com/evroon/msfs-rss/main/feeds/msfs.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -34,15 +34,6 @@
     <published>2026-11-26T23:20:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.flightsimulator.com/marketplace-update-week-of-november-23-2026/</id>
-    <title>Marketplace Update Week of November 23, 2026</title>
-    <updated>2026-11-26T21:40:30+00:00</updated>
-    <link href="https://www.flightsimulator.com/marketplace-update-week-of-november-23-2026/"/>
-    <link href="https://flightsimulator.azureedge.net/wp-content/uploads/2026/11/Marketplace-Week-of-Blog-Post-7-1-768x432.png"/>
-    <summary>Jump to:  MSFS 2020 Releases ↓  |  Marketplace Backlog ↓ Microsoft Flight Simulator 2024   New and Updated PS5 Products New on PS5 New on PS5 New on PS5 New on PS5 Updated on PS5 Updated on PS5 Updated on PS5 Updated on PS5 Updated on PS5 Updated on PS5 Updated on PS5 Updated on … Continued</summary>
-    <published>2026-11-26T21:40:30+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.flightsimulator.com/november-26-2026-weekly-briefing/</id>
     <title>November 26, 2026 Weekly Briefing</title>
     <updated>2026-11-26T23:20:19+00:00</updated>
@@ -86,6 +77,15 @@
     <link href="https://flightsimulator.azureedge.net/wp-content/uploads/2026/11/Picture2-768x432.png"/>
     <summary>In parallel with the release of Sim Update 17 for Microsoft Flight Simulator (2020), we’re excited to announce mouse and keyboard support is now available for both Microsoft Flight Simulator (2020) and Microsoft Flight Simulator 2024 with XBOX Cloud Gaming. Sim pilots can now take to the skies directly from a supported web browser using … Continued</summary>
     <published>2026-12-08T20:14:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.flightsimulator.com/su73/</id>
+    <title>Release Notes: Sim Update 7.3 [1.9.36.0] Now Available</title>
+    <updated>2026-12-09T18:00:10+00:00</updated>
+    <link href="https://www.flightsimulator.com/su73/"/>
+    <link href="https://flightsimulator.azureedge.net/wp-content/uploads/2026/12/Sim-Update-Beta-Cover-Banner-Image-2-1-768x432.png"/>
+    <summary>RELEASE NOTES Sim Update 7.3 – 1.9.36.0 If you are playing on PC, outdated packages in your community folder may have an unexpected impact on the title’s performance and behavior. If you suffer from stability issues or long loading times, move your community package(s) to another folder before relaunching the title. Stability &amp; Performance Fixed … Continued</summary>
+    <published>2026-12-09T18:00:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.flightsimulator.com/november-26-2026-weekly-briefing/</id>
@@ -142,15 +142,6 @@
     <published>2026-12-08T20:14:51+00:00</published>
   </entry>
   <entry>
-    <id>https://www.flightsimulator.com/carenado-ct206-2020-ps5/</id>
-    <title>Carenado CT206 Now Available for Microsoft Flight Simulator (2020) and PS5 (MSFS 2024)</title>
-    <updated>2026-12-03T00:10:31+00:00</updated>
-    <link href="https://www.flightsimulator.com/carenado-ct206-2020-ps5/"/>
-    <link href="https://flightsimulator.azureedge.net/wp-content/uploads/2026/10/keyart-768x432.png"/>
-    <summary>Developer Carenado released the CT206 for Microsoft Flight Simulator 2024 in October, and it immediately became popular with simmers due to its highly-detailed interior and exterior modeling, multiple variants, and accurate flight model. We’re thrilled to announce that this beautiful plane is now also available in the PlayStation 5 Marketplace for MSFS 2024 and for PC … Continued</summary>
-    <published>2026-12-03T00:10:31+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.flightsimulator.com/marketplace-update-week-of-november-30-2026/</id>
     <title>Marketplace Update Week of November 30, 2026</title>
     <updated>2026-12-03T23:09:13+00:00</updated>
@@ -196,13 +187,13 @@
     <published>2026-12-08T20:14:51+00:00</published>
   </entry>
   <entry>
-    <id>https://www.flightsimulator.com/release-notes-sim-update-17-1-40-4-0-now-available-msfs-2020/</id>
-    <title>Release Notes – Sim Update 17 [1.40.4.0] Now Available | MSFS 2020</title>
-    <updated>2026-12-07T21:43:55+00:00</updated>
-    <link href="https://www.flightsimulator.com/release-notes-sim-update-17-1-40-4-0-now-available-msfs-2020/"/>
-    <link href="https://flightsimulator.azureedge.net/wp-content/uploads/2025/05/MFS-40th_Evergreen_KeyArt_Horizontal_9600x5400_RGB-1024x576.jpg"/>
-    <summary>RELEASE NOTES Sim Update 17 – Final – 1.40.4.0 If you are playing on PC, outdated packages in your community folder may have an unexpected impact on the title’s performance and behavior. If you suffer from stability issues or long loading times, move your community package(s) to another folder before relaunching the title. New Content … Continued</summary>
-    <published>2026-12-07T21:43:55+00:00</published>
+    <id>https://www.flightsimulator.com/su73/</id>
+    <title>Release Notes: Sim Update 7.3 [1.9.36.0] Now Available</title>
+    <updated>2026-12-09T18:00:10+00:00</updated>
+    <link href="https://www.flightsimulator.com/su73/"/>
+    <link href="https://flightsimulator.azureedge.net/wp-content/uploads/2026/12/Sim-Update-Beta-Cover-Banner-Image-2-1-768x432.png"/>
+    <summary>RELEASE NOTES Sim Update 7.3 – 1.9.36.0 If you are playing on PC, outdated packages in your community folder may have an unexpected impact on the title’s performance and behavior. If you suffer from stability issues or long loading times, move your community package(s) to another folder before relaunching the title. Stability &amp; Performance Fixed … Continued</summary>
+    <published>2026-12-09T18:00:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.flightsimulator.com/expert-series-03/</id>
@@ -212,5 +203,14 @@
     <link href="https://flightsimulator.azureedge.net/wp-content/uploads/2026/11/aa422452-bb87-47a5-9795-5e246594315e-1024x576.png"/>
     <summary>The most technologically advanced super-midsize business jet in the world is now available for Microsoft Flight Simulator 2024 Pilots! Next-Generation Distinction The Praetor 600 is a super-midsize twin-engine business jet developed and manufactured by Brazilian aerospace company Embraer. The state-of-the-art aircraft took its maiden flight on March 31, 2018, and Embraer began deliveries in June … Continued</summary>
     <published>2026-12-08T18:10:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.flightsimulator.com/mouse-keyboard-support-comes-to-microsoft-flight-simulator-with-xbox-cloud-gaming/</id>
+    <title>Mouse &amp; Keyboard Support Comes to Microsoft Flight Simulator with XBOX Cloud Gaming</title>
+    <updated>2026-12-08T20:14:51+00:00</updated>
+    <link href="https://www.flightsimulator.com/mouse-keyboard-support-comes-to-microsoft-flight-simulator-with-xbox-cloud-gaming/"/>
+    <link href="https://flightsimulator.azureedge.net/wp-content/uploads/2026/11/Picture2.png"/>
+    <summary>In parallel with the release of Sim Update 17 for Microsoft Flight Simulator (2020), we’re excited to announce mouse and keyboard support is now available for both Microsoft Flight Simulator (2020) and Microsoft Flight Simulator 2024 with XBOX Cloud Gaming. Sim pilots can now take to the skies directly from a supported web browser using … Continued</summary>
+    <published>2026-12-08T20:14:51+00:00</published>
   </entry>
 </feed>
